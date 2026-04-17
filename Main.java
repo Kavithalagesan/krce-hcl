@@ -5,6 +5,7 @@ public class Main {
     System.out.println("hello world");
   }
   public static void main(String[] args) {
-    system.out.println(message);
+    System.out.println(message);
+    System.out.println("hi");
   }
 }
